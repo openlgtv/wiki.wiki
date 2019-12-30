@@ -1,0 +1,5 @@
+| Model Name | Description     | License                                                                                             | Package                                                                                          |
+| ---------- | --------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 32LD350    | Digital TV      | [GP2_MSTAR_License.pdf](http://www.lg.com/global/support/images/licenseGSZ/GP2_MSTAR_License.pdf) | [GP2_MSTAR_2.tar.gz](http://www.lg.com/global/support/images/opensourceGSZ/GP2_MSTAR_2.tar.gz) |
+| 26LH2000   | LCD open source | [GP_License_term.pdf](http://www.lg.com/global/support/images/licenseGSZ/GP_License_term.pdf)     | [GP1.tar.gz](http://www.lg.com/global/support/images/opensourceGSZ/GP1.tar.gz)                   |
+|            |                 |                                                                                                     |                                                                                                  |
