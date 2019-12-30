@@ -19,30 +19,34 @@ The structure consists of the structures of 6 double words.
 
 First 24 bytes of aCountryList_EU - data for United Kingdom:
 
-`4B 55 00 00 6C AF B6 00 9E 30 80 0D 00 00 00 00 00 00 00 00 70 AF B6 00`
-`4B 55 00 00 - Country ID ("UK")`
-`6C AF B6 00 - Country ID Addr (pointer to string "UK")`
-`9E 30 80 0D - Country features (will describe later)`
-`00 00 00 00 - Unknown. Always 0`
-`00 00 00 00 - gnRmmNumOfCountryInGroup.`
-`70 AF B6 00 - Country Name Addr (pointer to string "United Kingdom")`
-
+```
+4B 55 00 00 6C AF B6 00 9E 30 80 0D 00 00 00 00 00 00 00 00 70 AF B6 00
+4B 55 00 00 - Country ID ("UK")
+6C AF B6 00 - Country ID Addr (pointer to string "UK")
+9E 30 80 0D - Country features (will describe later)
+00 00 00 00 - Unknown. Always 0
+00 00 00 00 - gnRmmNumOfCountryInGroup.
+70 AF B6 00 - Country Name Addr (pointer to string "United Kingdom")
+```
 Country features double word structure rcode command output for UK on
 2009 year models:
 
-`+< > Country {c[0x474252:UK] 4[0] 5[1] C[1] O[1] L[1] V[0] N[0] D[1] A[0] dvr[0] ttx[0] acms[1] dAboost[1] mono[0] i/ii[0] f[United Kingdom]}`
-
+```
++< > Country {c[0x474252:UK] 4[0] 5[1] C[1] O[1] L[1] V[0] N[0] D[1] A[0] dvr[0] ttx[0] acms[1] dAboost[1] mono[0] i/ii[0] f[United Kingdom]}
+```
 Lets take third dword (don't forget about byte order) 0x0D80309E and
 present it as binary:
 
-`0 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 1 1 1 1 0`
-
+```
+0 0 0 0 1 1 0 1 1 0 0 0 0 0 0 0 0 0 1 1 0 0 0 0 1 0 0 1 1 1 1 0
+```
 I don't know for what first 16 bits, but second 16 bits store data for
 rcode output:
 
-`i/ii   mono    dAboost acms    ??  ttx dvr A   D   N   V   L   O   C   5   4`
-`0  0   1   1   0   0   0   0   1   0   0   1   1   1   1   0`
-
+```
+i/ii   mono    dAboost acms    ??  ttx dvr A   D   N   V   L   O   C   5   4
+0  0   1   1   0   0   0   0   1   0   0   1   1   1   1   0
+```
 Here is full rcode output table (second 16 bits in structure) for LH
 series and LE5300 (possible right for all 2010 year models)
 

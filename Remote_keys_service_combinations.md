@@ -22,32 +22,36 @@ Menu - select Options (but don't enter):
     Dissapear in few seconds.
   - Press "3" 7 times - shows:
 
-`Upgrade TV software`
-`` current version : Вер.AN-WL100x`OLD` ``
-`` update version : Вер.AN-WL100x`NEW` ``
-
+```
+Upgrade TV software
+` current version : Вер.AN-WL100x`OLD` `
+` update version : Вер.AN-WL100x`NEW` `
+```
 <File:/mnt/usb1/Drive1/wireless_baseband.alf>
 
   - Press "4" 7 times - shows:
 
-`Upgrade TV software`
-`` current version : Вер.AN-WL100x`OLD` ``
-`` update version : Вер.AN-WL100x`NEW` ``
-
+```
+Upgrade TV software
+` current version : Вер.AN-WL100x`OLD` `
+` update version : Вер.AN-WL100x`NEW` `
+```
 <File:/mnt/usb1/Drive1/wireless_rx_stmhost.bin>
 
   - Press "5" 7 times - shows:
 
-`Upgrade TV software`
-`` current version : Вер.AN-WL100x`OLD` ``
-`` update version : Вер.AN-WL100x`NEW` ``
-` `
-<File:/mnt/usb1/Drive1/wireless_rx_stmboot.bin>
+```
+Upgrade TV software
+` current version : Вер.AN-WL100x`OLD` `
+` update version : Вер.AN-WL100x`NEW` `
+ 
+```<File:/mnt/usb1/Drive1/wireless_rx_stmboot.bin>
 
   - Press "6" 7 times - shows:
 
-`Upgrade TV software`
-`` current version : Вер.AN-WL100x`OLD` ``
-`` update version : Вер.AN-WL100x`NEW` ``
-` `
-<File:/mnt/usb1/Drive1/wireless_rx_irblaster.bin>
+```
+Upgrade TV software
+` current version : Вер.AN-WL100x`OLD` `
+` update version : Вер.AN-WL100x`NEW` `
+ 
+```

@@ -18,25 +18,27 @@ write down a quick tutorial:
 
 What you need:
 
-`   * A LG LCD TV with an USB port that can be used to show pictures and play music.`
-`   * A Logitech Harmony Remote, from what I understand any model will work.`
-`   * An account to HarmonyRemote (http://members.harmonyremote.com).`
-`   * The Logitech Harmony Remote Software installed on your PC.`
-
+```
+   * A LG LCD TV with an USB port that can be used to show pictures and play music.
+   * A Logitech Harmony Remote, from what I understand any model will work.
+   * An account to HarmonyRemote (http://members.harmonyremote.com).
+   * The Logitech Harmony Remote Software installed on your PC.
+```
 How To:
 
-`  1. Access `<http://members.harmonyremote.com>` and log on with your credentials.`
-`  2. Once logged on, go to this specific adress: `<http://members.harmonyremote.com/EasyZapper/Infrared/ShowInfrared.asp>`.`
-`  3. On that page, click "Select an active device" and choose your LG TV.`
-`  4. After you have choosen you will be redirected back and given two choises, "Detect>" or "Manual>". Choose "Manual>".`
-`  5. Under Enter Infrared Codes, check to see that Data Type is set to "Pronto", in Data Value enter the following string: 0000 006d 0022 0002 0157 00ac 0015 0016 0015 0016 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0041 0015 0041 0015 0016 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0689 0157 0056 0015 0e94`
-`     Note: Copy/Paste the entire string as one row of text!`
-`  6. Leave the rest of the fields blank and press "Proceed".`
-`  7. "Converted from Pronto format successfully!" should be visible. Press "Next >".`
-`  8. Choose your LG TV if not already choosen.`
-`  9. In the name field write a name for the button. "Service Menu" or something like that.`
-` 10. Click on "Add >".`
-` 11. If you check your Logitech Harmony Remote Software you will see that you have the newly created button called "Service Menu".`
-` 12. Send the updates to your remote via the software.`
-` 13. The new button will show up in the LCD screen on your remote.`
-` 14. Press it and your (almost) done.`
+```
+  1. Access `<http://members.harmonyremote.com>` and log on with your credentials.
+  2. Once logged on, go to this specific adress: `<http://members.harmonyremote.com/EasyZapper/Infrared/ShowInfrared.asp>`.
+  3. On that page, click "Select an active device" and choose your LG TV.
+  4. After you have choosen you will be redirected back and given two choises, "Detect>" or "Manual>". Choose "Manual>".
+  5. Under Enter Infrared Codes, check to see that Data Type is set to "Pronto", in Data Value enter the following string: 0000 006d 0022 0002 0157 00ac 0015 0016 0015 0016 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0041 0015 0041 0015 0016 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0041 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0016 0015 0689 0157 0056 0015 0e94
+     Note: Copy/Paste the entire string as one row of text!
+  6. Leave the rest of the fields blank and press "Proceed".
+  7. "Converted from Pronto format successfully!" should be visible. Press "Next >".
+  8. Choose your LG TV if not already choosen.
+  9. In the name field write a name for the button. "Service Menu" or something like that.
+ 10. Click on "Add >".
+ 11. If you check your Logitech Harmony Remote Software you will see that you have the newly created button called "Service Menu".
+ 12. Send the updates to your remote via the software.
+ 13. The new button will show up in the LCD screen on your remote.
+```

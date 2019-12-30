@@ -108,8 +108,9 @@ DDI_VIDEO_BCMInit : Success 000000.759689:RootInit\]
 BKNI_P_GetTrackAllocEntry_resize: resizing from 4096-\>8192
 000000.761611:RootInit\] BKNI_Malloc(linuxuser) top users:
 
-`   blocks,   bytes, filename:line`
-
+```
+   blocks,   bytes, filename:line
+```
 000000.761732:RootInit\] 2428, 466176,
 commonutils/vdb/3556/C0/bvdb.c:347 000000.761809:RootInit\] 390, 17160,
 magnum/portinginterface/vdc/3556/bvdc_bufferheap_priv.c:636
@@ -173,8 +174,9 @@ FRC Initialize...================
 
 \=====================================
 
-`Warning at DDI_CMNIO_I2C_Read()@cmnio/cmnio_i2c_ddi.c:369`
-
+```
+Warning at DDI_CMNIO_I2C_Read()@cmnio/cmnio_i2c_ddi.c:369
+```
 -----
 
 I2cRead error \[No ACK\] : channel 4, device 1E
@@ -259,22 +261,26 @@ opened 000001.182668:RootInit\] country code: \[0x46494e\]
 Aspect Ratio 3, Source Aspect Ratio 2, DisplaySourceAs 0x0
 000001.312812:RootInit\] EU
 
-`_SourcePendingCB :=========================================================`
-`_SourcePendingCB : ------------- source pending occurred -----------------`
-`_SourcePendingCB :=========================================================`
-`VIDEO_SetRTS : RTS configuration Start _____`
-
-`Frame Rate 6, refresh rate 50000[Hz] `
-
-`Display Output is non Free Run 50[Hz] `
-
+```
+_SourcePendingCB :=========================================================
+_SourcePendingCB : ------------- source pending occurred -----------------
+_SourcePendingCB :=========================================================
+VIDEO_SetRTS : RTS configuration Start _____
+```
+```
+Frame Rate 6, refresh rate 50000[Hz] 
+```
+```
+Display Output is non Free Run 50[Hz] 
+```
 000001.455576:n1_000 \] \#\#\# 00:00:01.090 nexus_vdb: Displayed
 Aspect Ratio 3, Source Aspect Ratio 2, DisplaySourceAs 0x0
 000001.524077:RootInit\] \*\*\* 00:00:01.158 nexus_audio_input: Post
 Processing Stage 0x2bc49830 for destination 0x2bb81eb8 (port 10)
 
-`VIDEO_SetRTS : RTS configuration End _____`
-
+```
+VIDEO_SetRTS : RTS configuration End _____
+```
 000001.667592:RootInit\] \[WSS Disable\] 000001.723395:RootInit\] -----
 path control ----
 
@@ -287,34 +293,39 @@ Font(/mnt/lg/res/lgfont/lg_display_eu_newdingbet.ttf) has opened
 000002.130411:tVIDEO \] S Transition(TOGGLE) \! 000002.130557:tVIDEO \]
 E Transition(TOGGLE) \!
 
-`_SourcePendingCB :=========================================================`
-`_SourcePendingCB : ------------- source pending occurred -----------------`
-`_SourcePendingCB :=========================================================`
-`VIDEO_SetRTS : RTS configuration Start _____`
-
-`Frame Rate 6, refresh rate 50000[Hz] `
-
+```
+_SourcePendingCB :=========================================================
+_SourcePendingCB : ------------- source pending occurred -----------------
+_SourcePendingCB :=========================================================
+VIDEO_SetRTS : RTS configuration Start _____
+```
+```
+Frame Rate 6, refresh rate 50000[Hz] 
+```
 000002.163754:n1_000 \] \#\#\# 00:00:01.798 nexus_vdb: Displayed
 Aspect Ratio 3, Source Aspect Ratio 2, DisplaySourceAs 0x0
 000002.164466:tPQPrelo\] PQ PreloadTask Done\! Now task is
 exiting(8384b4) OSA_DeleteTask(taskId = 5d) called, tId = 5d
 _OSA_cleanup_handle. clean thread (5d:tPQPrelo)
 
-`VIDEO_SetRTS : RTS configuration End _____`
-`_SourcePendingCB :=========================================================`
-`_SourcePendingCB : ------------- source pending occurred -----------------`
-`_SourcePendingCB :=========================================================`
-`VIDEO_SetRTS : RTS configuration Start _____`
-
-`Frame Rate 6, refresh rate 50000[Hz] `
-
+```
+VIDEO_SetRTS : RTS configuration End _____
+_SourcePendingCB :=========================================================
+_SourcePendingCB : ------------- source pending occurred -----------------
+_SourcePendingCB :=========================================================
+VIDEO_SetRTS : RTS configuration Start _____
+```
+```
+Frame Rate 6, refresh rate 50000[Hz] 
+```
 000002.350676:n1_000 \] \#\#\# 00:00:01.985 nexus_vdb: Displayed
 Aspect Ratio 3, Source Aspect Ratio 2, DisplaySourceAs 0x0
 000002.357656:tCMMain \] \*\*\* 00:00:01.992 nexus_audio_input: Post
 Processing Stage 0x2bc49830 for destination 0x2bb81eb8 (port 10)
 
-`VIDEO_SetRTS : RTS configuration End _____`
-
+```
+VIDEO_SetRTS : RTS configuration End _____
+```
 000002.484046:n1_002 \] \#\# noisePresent\[1\], stereo\[0\], sap\[0\],
 dualMono\[0\], nicam\[0\] \#\#\#\#\#\#
 
@@ -393,19 +404,21 @@ ret = 8195 000008.942252:SSU_Main\] \[gCurVerSoftware = 0x03041301\]
 000009.142311:RootInit\] MAIN PostInit Done\! 000009.143453:RootInit\]
 MAIN_Root() Task Exit 000009.148405:tImageCa\]
 
-`UI_MAIN_ImagePreLoadingTask start.........`
-
+```
+UI_MAIN_ImagePreLoadingTask start.........
+```
 000009.148560:tImageCa\] _MAIN_InitMtxLockB.........
 
 000009.225568:RootInit\] findSymByAddr(838cb0) takes 82 ms Now task is
 exiting(MAIN_Root) OSA_DeleteTask(taskId = 22) called, tId = 22
 _OSA_cleanup_handle. clean thread (22:RootInit)
 
-`  11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)~| DirectFB 1.2.7 |11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)~`
-`       (c) 2001-2008  The world wide DirectFB Open Source Community`
-`       (c) 2000-2004  Convergence (integrated media) GmbH`
-`     ----------------------------------------------------------------`
-
+```
+  11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)~| DirectFB 1.2.7 |11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)11:42, 7 December 2010 (MSK)~
+       (c) 2001-2008  The world wide DirectFB Open Source Community
+       (c) 2000-2004  Convergence (integrated media) GmbH
+     ----------------------------------------------------------------
+```
 (\*) DirectFB/Core: Single Application Core. (2009-12-04 08:57) (\*)
 DirectFB/Graphics: LG GPUDDI(DEVMEM) 0.1 (LG Electronics Inc.) (\*)
 DirectFB/Core/WM: Default 0.3 (directfb.org) (\*) Direct/Interface:

@@ -14,17 +14,18 @@ kernel be included).
 To unpack an epk (official of LGMOD) simply use the python script
 un_epk.py I have done based on lucas work.
 
-`arno1@VM4 :> ls`
-`LGMOD142.epk un_epk.py`
-`arno1@VM4 :> ./un_epk.py LGMOD142.epk`
-`pak 0 starts at 0x000000d0, length: 0x0013a084`
-`EPK file: LGMOD142.epk, type: epak, size of packs: 0x0013a084, version: 00031400, contains 1 paks, tv model: HE_DTV_GP_M_AAAAABAA`
-`saving root.pak, version: 00010402, date: 20100609, mode: 0, modelname: DVB-SATURN6`
-`arno1@VM4 :> ls`
-`LGMOD142.epk LGMOD142.epk_header LGMOD142.epk_root.mtd  LGMOD142.epk_root.pak_header un_epk.py`
-`arno1@VM4 :> ./un_epk.py`
-`Usage: un_epk`
-
+```
+arno1@VM4 :> ls
+LGMOD142.epk un_epk.py
+arno1@VM4 :> ./un_epk.py LGMOD142.epk
+pak 0 starts at 0x000000d0, length: 0x0013a084
+EPK file: LGMOD142.epk, type: epak, size of packs: 0x0013a084, version: 00031400, contains 1 paks, tv model: HE_DTV_GP_M_AAAAABAA
+saving root.pak, version: 00010402, date: 20100609, mode: 0, modelname: DVB-SATURN6
+arno1@VM4 :> ls
+LGMOD142.epk LGMOD142.epk_header LGMOD142.epk_root.mtd  LGMOD142.epk_root.pak_header un_epk.py
+arno1@VM4 :> ./un_epk.py
+Usage: un_epk
+```
 extract epk to epk header and pak files (full pak, pak header and pak
 data (mtd content))
 
@@ -53,13 +54,15 @@ implemented) to unpak it.
 If you do not have unsquashfs and mksquashfs commands, you'll have to
 install :
 
-`>sudo apt-get install squashfs-tools`
-
+```
+>sudo apt-get install squashfs-tools
+```
 Deflate the to be modified rootfs under linux like this, for exemple
 with rootfs flash image taken from example above :
 
-`>sudo unsquashfs LGMOD142.epk_root.mtd`
-
+```
+>sudo unsquashfs LGMOD142.epk_root.mtd
+```
 You'll get a directory "squashfs-root" with the content of the rootfs.
 
 It's important to do this as root (sudo) else you won't have rights to
@@ -94,8 +97,9 @@ image.
 
 From outside your modified squashfs-root directory do :
 
-`>sudo mksquashfs squashfs-root`
-
+```
+>sudo mksquashfs squashfs-root
+```
 **Take care on saturn6 based TV the flash partition for rootfs is
 limited to 1,5 Mbytes your resulting image should be less or equal to
 that size.**
@@ -114,23 +118,26 @@ that will share soon.
 
 calculate flash image CRC :
 
-`> ./pak_crc.py LGMOD156.sqfs `
-`file: LGMOD156.sqfs, CRC: 0x2978a31a`
-
+```
+> ./pak_crc.py LGMOD156.sqfs 
+file: LGMOD156.sqfs, CRC: 0x2978a31a
+```
 Concatenate pak header (for example those of LGMOD1.5.5) and flash image
 :
 
-`> cat LGMOD155.epk_root.pak_header LGMOD156.sqfs > LGMOD156.pak_nocrc`
-
+```
+> cat LGMOD155.epk_root.pak_header LGMOD156.sqfs > LGMOD156.pak_nocrc
+```
 No edit the pak file to edit header with an hex editor (here ghex2) :
 Change version at offset 0x48 to 0x4B (little endian again so 1.5.6 is
 0x06 0x05 0x01 0x00) Change flash image size contained in pak at offset
 0x04 to 0x07, here LGMOD156.sqfs is 1490944 bytes which in hex is
 0x16C000
 
-`> ls -al LGMOD156.sqfs`
-`-rwx------ 1 arno1 users 1490944 2011-02-04 18:03 LGMOD156.sqfs`
-
+```
+> ls -al LGMOD156.sqfs
+-rwx------ 1 arno1 users 1490944 2011-02-04 18:03 LGMOD156.sqfs
+```
 So size is in little endian 0x00 0xC0 0x16 0x00
 
 ![<File:LGMOD156.pak> nocrc.png](LGMOD156.pak_nocrc.png
@@ -148,8 +155,9 @@ include only one pak into epk.
 
 First concatenate a header with pak file :
 
-`> cat LGMOD155.epk_header LGMOD156.pak > LGMOD156.epk`
-
+```
+> cat LGMOD155.epk_header LGMOD156.pak > LGMOD156.epk
+```
 Then edit the file with hex editor to change epk version and pak offset
 and size. In epk header starting at offset 0x0C starts the pak table for
 each pak 2 infos, first offset in file (32 bits) then pak size (32 bits)

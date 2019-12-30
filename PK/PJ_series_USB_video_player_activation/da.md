@@ -18,11 +18,12 @@ blive spurgt om du vil opgradere.
 5\. Tag USB ud af TV og sæt i PC. Lav i roden af drevet filen patch.sh
 (brug Notepad i Windows). Filen skal indeholde følgende:
 
-`devmem 0x70F8380 32 0x34420001`
-`devmem 0x70F8384 32 0x34840003`
-`devmem 0x70F9C28 32 0x00000000`
-`devmem 0x70F9C34 32 0x00000000`
-
+```
+devmem 0x70F8380 32 0x34420001
+devmem 0x70F8384 32 0x34840003
+devmem 0x70F9C28 32 0x00000000
+devmem 0x70F9C34 32 0x00000000
+```
 6\. Herefter skal du installere nyeste version af LGMOD. Samme
 fremgangsmåde som i pkt.
 3. http://openlgtv.org.ru/forum/viewtopic.php?f=5\&t=8

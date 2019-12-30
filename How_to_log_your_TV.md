@@ -37,51 +37,59 @@ prompt.
 
 1.7 entre command "51", you should get this menu :
 
-`========In-Start Menu Contorl========`
-`[10] In-Start Menu Contorl `
-
-`========Factory Adjust ========`
-`[20] Factory Adjust`
-
-`=====SUMODE Configuration Contorl=====`
-`[40] SUMODE configuration set`
-
-`To Exit : 0xff`
-`Select Command:`
-
+```
+========In-Start Menu Contorl========
+[10] In-Start Menu Contorl 
+```
+```
+========Factory Adjust ========
+[20] Factory Adjust
+```
+```
+=====SUMODE Configuration Contorl=====
+[40] SUMODE configuration set
+```
+```
+To Exit : 0xff
+Select Command:
+```
 1.8 Enter command "10", you should get this
 
-`Select Command: 0x10`
-`[10] ~ [1F]`
-`[10] Module Control Test`
-`[11] PowerOff StatusTest`
-`[12] Temperature Threshold Test`
-`[13] BaudRate Test`
-`[14] PDP Use Timer Test`
-`[15] Pattern Test`
-`[16] Sub BC Test`
-`==============================`
-`To Exit : 0xff`
-`Select Command:`
-
+```
+Select Command: 0x10
+[10] ~ [1F]
+[10] Module Control Test
+[11] PowerOff StatusTest
+[12] Temperature Threshold Test
+[13] BaudRate Test
+[14] PDP Use Timer Test
+[15] Pattern Test
+[16] Sub BC Test
+==============================
+To Exit : 0xff
+Select Command:
+```
 1.9 Enter command "13", you should get this
 
 Select Command: 0x13
 
-`2400 | 4800 | 9600 | 14400 | 19200 | 38400 | 57600 | 115200 | 460800 |`
-`0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |`
-
-`If you change baud rate, must change your terminal baudrate`
-`To Exit : 0xff`
-
+```
+2400 | 4800 | 9600 | 14400 | 19200 | 38400 | 57600 | 115200 | 460800 |
+0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+```
+```
+If you change baud rate, must change your terminal baudrate
+To Exit : 0xff
+```
 Enter Baud Rate: 0x7
 
 1.10 Enter command "7" (115200) and that's it serial line speed changed.
 You'll get a message like this :
 
-`Chд…„¤cgиb‡`
-`Baudrate Change compleat~!`
-
+```
+Chд…„¤cgиb‡
+Baudrate Change compleat~!
+```
 1.11 Switch off your tv
 
 2- Making first boot stage (U-boot and kernel) "speak"

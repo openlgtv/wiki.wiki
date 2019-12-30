@@ -32,13 +32,14 @@ on screen instructions to apply the epk file.
 
 If you do not get network connectivity follow these steps:
 
-`   Connect the serial port on a PC to the serial port on the TV using a standard null modem cable (as used for Cisco routers etc)`
-`   Configure the terminal emulator on your PC to 9600 baud, 8 data bits, no parity, 1 stop bit, no flow control`
-`   Initiate the connection`
-`   type d to enter debug mode (you may need to enter this multiple times until a menu scrolls through)`
-`   type sh to enter the shell`
-`   type ifconfig to display the network config, this should show the network device and IP address if present as an entry for eth0`
-
+```
+   Connect the serial port on a PC to the serial port on the TV using a standard null modem cable (as used for Cisco routers etc)
+   Configure the terminal emulator on your PC to 9600 baud, 8 data bits, no parity, 1 stop bit, no flow control
+   Initiate the connection
+   type d to enter debug mode (you may need to enter this multiple times until a menu scrolls through)
+   type sh to enter the shell
+   type ifconfig to display the network config, this should show the network device and IP address if present as an entry for eth0
+```
 If there is not a network adapter shown as eth0 then type dmesg, this
 should show whether the device was detected and hopefully give further
 clues as to why
@@ -55,8 +56,9 @@ issue between the included driver and the hardware, you have 2 options:
 
 1\) try different hardware for the USB to Network adapter
 
-`    or`
-
+```
+    or
+```
 2\) try updating the driver using these steps staying in the cmd shell
 above type lsusb which will list the USB devices and IDs If your device
 is an ASIX AX88718 (lsmod shows this as ID 0B95:1780) then there seem to

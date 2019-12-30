@@ -1,15 +1,17 @@
 *What you need*
 
-`   * Hardware:`
-`         o An Arduino card (http://arduino.cc) (I used a Duemilanove)`
-`         o A USB cable`
-`         o A 100Ohm resistor`
-`         o An IR led emitter`
-
-`   * Software:`
-`         o Arduino software (http://arduino.cc/en/Main/Software)`
-`         o Excellent IR remote library written by Ken Shirriff (http://arcfn.com/files/IRremote.zip)`
-
+```
+   * Hardware:
+         o An Arduino card (http://arduino.cc) (I used a Duemilanove)
+         o A USB cable
+         o A 100Ohm resistor
+         o An IR led emitter
+```
+```
+   * Software:
+         o Arduino software (http://arduino.cc/en/Main/Software)
+         o Excellent IR remote library written by Ken Shirriff (http://arcfn.com/files/IRremote.zip)
+```
 Wiring things
 
 As described on Ken Shirriff's blog
@@ -52,6 +54,7 @@ press Send. The signal has been sent, your TV should ask you a password
 
 Sources
 
-`   * LG USB Port Hack (http://lgusb.wikispaces.com/)`
-`   * Ken Shirriff's blog (http://www.arcfn.com/2009/08/multi-protocol-infrared-remote-library.html)`
-`   * Fritzing for the schema (http://fritzing.org/)`
+```
+   * LG USB Port Hack (http://lgusb.wikispaces.com/)
+   * Ken Shirriff's blog (http://www.arcfn.com/2009/08/multi-protocol-infrared-remote-library.html)
+```

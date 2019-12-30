@@ -48,18 +48,19 @@ Bulgaria: devmem 0x7B69158 32 0x0F8430A5
 
 3.14 pk: devmem 0x07429AA8 32 0x00000000
 
-`Will describe what patch do.`
-`In _EMF_MovieListItemWinHandler + 0x94c (this offset for 3.55. It's may differ in other version):`
-`LOAD:007038A4 addiu $s1, $sp, arg_3B4`
-`LOAD:007038A8 move $a0, $s1`
-`LOAD:007038AC jalr $t9`
-`LOAD:007038B0 addiu $a1, $sp, arg_3C`
-`LOAD:007038B4 lw $v1, arg_3C($sp)`
-`LOAD:007038B8 bnez $v1, loc_703898`
-`LOAD:007038BC lw $gp, arg_20($sp)`
-`LOAD:007038C0 lw $t9, off_1026A234 # API_EME_PreviewDivx`
-`LOAD:007038C4 lw $a1, arg_4C($sp)`
-`LOAD:007038C8 lw $a2, arg_50($sp)`
-`LOAD:007038CC jalr $t9`
-`LOAD:007038D0 move $a0, $s1`
-`I simple replace jalr $t9 (call API_EME_PreviewDivx) with nop.`
+```
+Will describe what patch do.
+In _EMF_MovieListItemWinHandler + 0x94c (this offset for 3.55. It's may differ in other version):
+LOAD:007038A4 addiu $s1, $sp, arg_3B4
+LOAD:007038A8 move $a0, $s1
+LOAD:007038AC jalr $t9
+LOAD:007038B0 addiu $a1, $sp, arg_3C
+LOAD:007038B4 lw $v1, arg_3C($sp)
+LOAD:007038B8 bnez $v1, loc_703898
+LOAD:007038BC lw $gp, arg_20($sp)
+LOAD:007038C0 lw $t9, off_1026A234 # API_EME_PreviewDivx
+LOAD:007038C4 lw $a1, arg_4C($sp)
+LOAD:007038C8 lw $a2, arg_50($sp)
+LOAD:007038CC jalr $t9
+LOAD:007038D0 move $a0, $s1
+```

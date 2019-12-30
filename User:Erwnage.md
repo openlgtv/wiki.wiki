@@ -2,13 +2,14 @@
 
 Using \[lg-tv-command\](:
 
-`for i in a b c d e f g h i j k l m n o p q r s t u v w x y z; do \`
-`  for j in a b c d e f g h i j k l m n o p q r s t u v w x y z; do \`
-`    echo -n "$i $j : "; \`
-`    LG_DEVICE=/dev/tty.KeySerial1 ./lg-tv-command "$i$j" | head -n 1; \`
-`  done;`
-`done`
-
+```
+for i in a b c d e f g h i j k l m n o p q r s t u v w x y z; do \
+  for j in a b c d e f g h i j k l m n o p q r s t u v w x y z; do \
+    echo -n "$i $j : "; \
+    LG_DEVICE=/dev/tty.KeySerial1 ./lg-tv-command "$i$j" | head -n 1; \
+  done;
+done
+```
 |    |                      |                                  |
 | -- | -------------------- | -------------------------------- |
 | ab | 49344 (0xC0C0)       | tool option 1 (undocumented)     |
